@@ -110,8 +110,8 @@ h1 {
   content: "\e61b";
 }
 
-.fa-bluesky::before {
-  content: "\e671";
+.fa-instagram::before {
+  content: "\f16d";
 }
 
 .fa-github::before {
